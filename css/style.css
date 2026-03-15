@@ -1,0 +1,38 @@
+
+img{
+  height: 300px;
+  margin: auto;
+  display: block;
+  text-align: center;
+}
+
+h1{
+  color: cadetblue;
+  text-align: center;
+}
+h2{
+  color: rgb(33, 84, 86);
+  text-align: center;
+
+}
+a{
+  color: rgb(6, 133, 91);
+  text-decoration: none;
+  text-align: center;
+  display: block;
+}
+p{
+  width: 300px;
+  height: auto;
+  color: rgb(19, 94, 69);
+  font-weight: 300;
+  font-size: large;
+  line-height: 1.6;
+  margin: auto;
+  text-align: center;
+}
+
+li{
+  font-size: 20px;
+  color: rgb(33, 84, 86);;
+}
